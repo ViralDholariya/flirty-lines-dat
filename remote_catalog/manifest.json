@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "languages": ["en", "gu", "hi"],
+  "extraCategories": [
+    {
+      "id": "festival_special",
+      "title": "Festival & Celebration",
+      "subtitle": "Sweet wishes & playful festival lines",
+      "emoji": "🎉",
+      "pastelBgHex": "#FFF3E0",
+      "accentColorHex": "#F97316",
+      "lines": [
+        "Every celebration feels ten times brighter when you're part of it! ✨",
+        "Sending you sparkles, smiles, and an excuse to meet for dessert soon. 🎉💖",
+        "તમારી સાથે હોય તો દરેક તહેવારની રોનક બમણી થઈ જાય છે! ✨💖",
+        "तुम्हारे साथ हर त्योहार की चमक दोगुनी हो जाती है! ✨💖"
+      ]
+    }
+  ]
+}
